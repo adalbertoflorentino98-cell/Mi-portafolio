@@ -1,0 +1,284 @@
+
+/* --- Variables y Configuración General --- */
+:root {
+    --bg-primary: #f4f7f6;
+    --bg-secondary: #ffffff;
+    --text-color: #333333;
+    --accent-color: #0056b3;
+    --accent-hover: #003d82;
+    --dark-blue: #1e293b;
+    --light-gray: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-primary);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+/* --- Barra de Navegación --- */
+header {
+    background-color: var(--dark-blue);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.navbar .logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* --- Sección Sobre Mí (Hero) --- */
+.hero-section {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+}
+
+.hero-img img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    color: var(--dark-blue);
+    margin-bottom: 5px;
+}
+
+.matricula {
+    font-size: 1.1rem;
+    color: #64748b;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #475569;
+}
+
+/* --- Tarjetas de Información --- */
+.info-section {
+    background-color: var(--bg-primary);
+}
+
+.info-section h2, .projects-section h2, .contact-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--dark-blue);
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.grid-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--bg-secondary);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--accent-color);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: var(--dark-blue);
+}
+
+.card h3 i {
+    color: var(--accent-color);
+    margin-right: 10px;
+}
+
+.card ul {
+    list-style-position: inside;
+    padding-left: 5px;
+}
+
+/* --- Sección de Proyectos --- */
+.projects-section {
+    background-color: var(--bg-secondary);
+}
+
+.grid-projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--bg-primary);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--light-gray);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    color: var(--dark-blue);
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+.tech-tag {
+    display: inline-block;
+    background: var(--dark-blue);
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-right: 5px;
+}
+
+/* --- Sección de Contacto --- */
+.contact-section {
+    background-color: var(--dark-blue);
+    color: #ffffff;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #ffffff;
+}
+
+.contact-info {
+    margin: 30px 0;
+    font-size: 1.2rem;
+}
+
+.contact-info a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    color: #ffffff;
+    font-size: 2rem;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #38bdf8;
+}
+
+/* --- Pie de Página --- */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* --- DISEÑO RESPONSIVO (Media Queries) --- */
+@media (min-width: 768px) {
+    .hero-container {
+        flex-direction: row;
+        text-align: left;
+    }
+    
+    .hero-img img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links li {
+        margin: 0 10px;
+    }
+}
